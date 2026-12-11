@@ -541,7 +541,7 @@ function finishQuiz(){
   say("✅ <b>Quiz complete!</b> 🧲<br><br>Here's your comfort profile:", function(){
     dashcard([["Concern", q.concern],["Timeline", q.timeline]]);
     say("I'll put together your <b>personalized comfort plan</b> and send it to your number. At your visit our tech gives you an <b>exact written quote</b> before any work starts — <b>no surprise bills</b>, ever.<br><br>That's the whole point — <b>every breakdown becomes a same-day fix</b>, not a customer lost to the company with the 24/7 line. ❄️<br><br>Anything else I can help with?", function(){
-      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"}]);
+      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
     });
   });
 }
@@ -606,7 +606,7 @@ function finishPrepQuiz(){
   say("✅ <b>Quiz complete!</b> 📋<br><br>Here's your consult-prep profile:", function(){
     dashcard([["Prior", q.prior],["Priority", q.priority]]);
     say("I'll put together a <b>personalized comfort plan</b> built around your priority and send it to your number — plus what to have ready for the visit (your system's age and any recent bills, if you have them handy), so the visit is all signal, no guesswork.<br><br>That's the whole point — <b>every breakdown becomes a same-day fix</b>, not a customer lost to the company with the 24/7 line. ❄️<br><br>Anything else I can help with?", function(){
-      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"}]);
+      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
     });
   });
 }
@@ -675,7 +675,7 @@ function finishWinterQuiz(){
   say("✅ <b>Quiz complete!</b> 🔥<br><br>Here's your winter-ready profile:", function(){
     dashcard([["Heating", q.heating],["Worry", q.worry]]);
     say("I'll put together a <b>personalized winter-ready plan</b> built around your worry and send it to your number — plus what to have ready for the visit (your system's age and any recent bills, if you have them handy), so the visit is all signal, no guesswork. On the call, our tech confirms the actual tune-up slot with you — no guessing, no pressure.<br><br>That's the whole point — <b>every breakdown becomes a same-day fix</b>, not a customer lost to the company with the 24/7 line. ❄️<br><br>Anything else I can help with?", function(){
-      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"}]);
+      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
     });
   });
 }
@@ -747,7 +747,7 @@ function finishEnergyQuiz(){
   say("✅ <b>Quiz complete!</b> ⚡<br><br>Here's your energy-savings profile:", function(){
     dashcard([["Bills", q.bills],["Age", q.age]]);
     say("I'll put together a <b>personalized energy-savings plan</b> built around your bills and your system's age and send it to your number — plus what to have ready for the visit (your system's age and any recent bills, if you have them handy), so the visit is all signal, no guesswork. On the call, our tech confirms the actual savings estimate with you — no guessing, no pressure.<br><br>That's the whole point — <b>every breakdown becomes a same-day fix</b>, not a customer lost to the company with the 24/7 line. ❄️<br><br>Anything else I can help with?", function(){
-      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"}]);
+      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
     });
   });
 }
@@ -821,7 +821,7 @@ function finishReplacementQuiz(){
   say("✅ <b>Quiz complete!</b> 🏠<br><br>Here's your replacement profile:", function(){
     dashcard([["System", q.system],["Age", q.age]]);
     say("I'll put together a <b>personalized replacement plan</b> built around your system and its age and send it to your number — plus what to have ready for the visit (your system's age and any recent bills, if you have them handy), so the visit is all signal, no guesswork. On the call, our tech confirms the actual replacement quote with you — no guessing, no pressure.<br><br>That's the whole point — <b>every breakdown becomes a same-day fix</b>, not a customer lost to the company with the 24/7 line. ❄️<br><br>Anything else I can help with?", function(){
-      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"}]);
+      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
     });
   });
 }
@@ -895,7 +895,7 @@ function finishMaintenanceQuiz(){
   say("✅ <b>Quiz complete!</b> 🔧<br><br>Here's your maintenance profile:", function(){
     dashcard([["System", q.system],["Last tune-up", q.last]]);
     say("I'll put together a <b>personalized maintenance plan</b> built around your system and your last tune-up and send it to your number — plus what to have ready for the visit (your system's age and any recent bills, if you have them handy), so the visit is all signal, no guesswork. On the call, our tech confirms the actual tune-up details with you — no guessing, no pressure.<br><br>That's the whole point — <b>every breakdown becomes a same-day fix</b>, not a customer lost to the company with the 24/7 line. ❄️<br><br>Anything else I can help with?", function(){
-      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"}]);
+      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
     });
   });
 }
@@ -968,7 +968,7 @@ function finishDuctQuiz(){
   say("✅ <b>Quiz complete!</b> 🌬️<br><br>Here's your duct & airflow profile:", function(){
     dashcard([["Airflow", q.airflow],["Last cleaning", q.last]]);
     say("I'll put together a <b>personalized duct & airflow plan</b> built around your airflow issue and your last cleaning and send it to your number — plus what to have ready for the visit (your system's age and any recent bills, if you have them handy), so the visit is all signal, no guesswork. On the call, our tech confirms the actual duct details with you — no guessing, no pressure.<br><br>That's the whole point — <b>every breakdown becomes a same-day fix</b>, not a customer lost to the company with the 24/7 line. ❄️<br><br>Anything else I can help with?", function(){
-      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"}]);
+      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
     });
   });
 }
@@ -1056,7 +1056,90 @@ function finishThermostatQuiz(){
   say("✅ <b>Quiz complete!</b> 🌡️<br><br>Here's your thermostat profile:", function(){
     dashcard([["Setup", q.setup],["Pain", q.pain]]);
     say("I'll put together a <b>personalized thermostat plan</b> built around your thermostat and what bugs you most about it and send it to your number — plus what to have ready for the visit (your system's age and any recent bills, if you have them handy), so the visit is all signal, no guesswork. On the call, our tech confirms the actual thermostat details with you — no guessing, no pressure.<br><br>That's the whole point — <b>every breakdown becomes a same-day fix</b>, not a customer lost to the company with the 24/7 line. ❄️<br><br>Anything else I can help with?", function(){
-      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"}]);
+      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
+    });
+  });
+}
+
+
+/* ============================================================
+   FLOW 13 — 60-sec mini-split quiz (fleet ninth-quiz port, 2026-12-11)
+   HONESTY (hard rule): Aria promises a personalized mini-split plan built
+   around the visitor's space + priority, the tech confirms the actual
+   space/system details on the call, and the exact written quote comes
+   AT THE VISIT — NEVER invented prices, availability, slots held,
+   outcomes, or guarantees.
+   Router audit 2026-12-11: the 'mini-split quiz' trigger MUST sit FIRST,
+   before the thermostat-quiz trigger (and therefore before duct,
+   maintenance, replacement, energy, winter, prep and comfort) — the chip
+   value 'mini-split quiz' contains 'quiz', so the comfort quiz's word-start
+   'quiz' match would otherwise hijack it into the comfort quiz (the
+   real-estate 'buy'/'buyer' bug class, 2026-10-20). Aliases 'mini split
+   quiz' and 'ductless quiz' ride the same trigger. Audit: 'mini-split',
+   'mini split' and 'ductless' appear in NO router branch and nowhere in
+   index.html ('split' hits in widget.js are String.split calls only); no
+   earlier branch (emergency/location/book/quote/review) matches
+   'mini-split quiz' / 'mini split quiz' / 'ductless quiz'; bare
+   'mini-split' / 'mini split' fall through to the graceful fallback,
+   never the quiz; bare 'ductless' reaches the duct info branch
+   the "duct" keyword BELOW the quiz triggers (word-start prefix match) and
+   shows ductHtml(), never the quiz — but 'ductless quiz' is caught by
+   this trigger first, while 'duct quiz' still starts the duct quiz;
+   bare 'quiz' still starts the comfort quiz; 'thermostat quiz' /
+   'duct quiz' / 'maintenance quiz' / 'replacement quiz' / 'energy quiz' /
+   'winter quiz' / 'prep quiz' still start theirs. Q1/Q2 chips are
+   distinct from every existing quiz's chips. */
+var MINISPLIT_SPACES = ["Room addition", "Garage or workshop", "Sunroom", "Whole home, no ducts"];
+var MINISPLIT_PRIORITIES = ["Cooling first", "Heating too", "Quiet comfort", "Lower bills"];
+
+function startMiniSplitQuiz(){
+  step = { flow:"minisplit", i:0, data:{} };
+  say("The <b>60-second mini-split quiz!</b> 🌀<br><br>Two quick questions and I'll build your <b>mini-split profile</b> — then I'll put together a <b>personalized mini-split plan</b> built around your space and what matters most to you. No spam, no guesswork.<br><br><b>First: which space are you thinking about?</b>", function(){
+    setChips(MINISPLIT_SPACES.map(function(c){ return {label:c, value:c}; }));
+  });
+}
+function miniSplitStep(text){
+  var t = text.trim(), d = step.data;
+  if(step.i === 0){
+    d.space = quizCanon(t, MINISPLIT_SPACES); step.i = 1;
+    say("Got it — <b>"+esc(d.space)+"</b>. 🌀<br><br><b>What matters most to you?</b>", function(){
+      setChips(MINISPLIT_PRIORITIES.map(function(x){ return {label:x, value:x}; }));
+    });
+    return;
+  }
+  if(step.i === 1){
+    d.priority = quizCanon(t, MINISPLIT_PRIORITIES); step.i = 2;
+    say("Noted — <b>"+esc(d.priority)+"</b> it is. 🌀<br><br><b>What's your name</b> for the mini-split profile?", function(){ setChips([]); });
+    return;
+  }
+  if(step.i === 2){
+    if(t.length < 2 || t.length > 40){ say("Just your name is fine — 2 to 40 characters 🙂"); return; }
+    d.name = t; step.i = 3;
+    var first = t.split(" ")[0]; first = first.charAt(0).toUpperCase() + first.slice(1);
+    say("Thanks, <b>"+esc(first)+"</b>! And the best <b>number</b> to send your mini-split plan to?", function(){ setChips([]); });
+    return;
+  }
+  if(step.i === 3){
+    var dg = digits(text);
+    if(dg.length < 7){ say("Hmm, that doesn't look like a complete number — mind double-checking it? <i>(digits only is fine)</i>"); return; }
+    d.phone = t;
+    finishMiniSplitQuiz(); return;
+  }
+}
+function finishMiniSplitQuiz(){
+  var q = step.data;
+  saveLead({
+    name: q.name,
+    phone: q.phone,
+    topic: "Mini-split quiz — qualified lead",
+    details: "Space " + q.space + " · Priority " + q.priority,
+    source: "mini-split quiz"
+  });
+  step = { flow:null, i:0, data:{} }; /* back to idle before the card renders */
+  say("✅ <b>Quiz complete!</b> 🌀<br><br>Here's your mini-split profile:", function(){
+    dashcard([["Space", q.space],["Priority", q.priority]]);
+    say("I'll put together a <b>personalized mini-split plan</b> built around your space and what matters most to you and send it to your number — plus what to have ready for the visit (the room's size and where you'd picture the indoor unit, if you have a spot in mind), so the visit is all signal, no guesswork. On the call, our tech confirms the actual space and system details with you, and your exact written quote comes at the visit — no guessing, no pressure.<br><br>That's the whole point — <b>every breakdown becomes a same-day fix</b>, not a customer lost to the company with the 24/7 line. ❄️<br><br>Anything else I can help with?", function(){
+      setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
     });
   });
 }
@@ -1078,6 +1161,7 @@ function route(text){
   if(step.flow === "maintenance"){ maintenanceStep(text); return; }
   if(step.flow === "duct"){ ductStep(text); return; }
   if(step.flow === "thermostat"){ thermostatStep(text); return; }
+  if(step.flow === "minisplit"){ miniSplitStep(text); return; }
 
   if(has(t, "emergency", "midnight", "after hour", "after-hour", "closed right now", "11:42", "no cool", "no-cool", "a/c died", "ac died", "unit died", "108")){ startAfterHours(); return; }
   /* location branch runs before service branches (word-start matching fixes the
@@ -1098,6 +1182,23 @@ function route(text){
      fallback, never the quiz; bare 'quiz' still starts the comfort quiz;
      'duct quiz' / 'maintenance quiz' / 'replacement quiz' / 'energy quiz' /
      'winter quiz' / 'prep quiz' still start theirs. */
+  /* 60-sec mini-split quiz: trigger FIRST, before the thermostat-quiz
+     trigger (and therefore before duct, maintenance, replacement, energy,
+     winter, prep and comfort) — the chip value 'mini-split quiz' contains
+     'quiz', so the comfort quiz's word-start 'quiz' match would otherwise
+     hijack it into the comfort quiz (the real-estate 'buy'/'buyer' bug
+     class, 2026-10-20). Audit: no earlier branch
+     (emergency/location/book/quote/review) matches 'mini-split quiz' /
+     'mini split quiz' / 'ductless quiz'; 'mini-split' / 'mini split' /
+     'ductless' are not router keywords ('split' hits are String.split
+     calls only), so bare 'mini-split' / 'mini split' fall through to the
+     graceful fallback and bare 'ductless' reaches the duct info branch
+     the "duct" keyword below, never the quiz; 'ductless quiz' is caught here
+     first while 'duct quiz' still starts the duct quiz; bare 'quiz' still
+     starts the comfort quiz; 'thermostat quiz' / 'duct quiz' /
+     'maintenance quiz' / 'replacement quiz' / 'energy quiz' /
+     'winter quiz' / 'prep quiz' still start theirs. */
+  if(has(t, "mini-split quiz", "mini split quiz", "ductless quiz")){ startMiniSplitQuiz(); return; }
   if(has(t, "thermostat quiz", "smart thermostat quiz")){ startThermostatQuiz(); return; }
   /* 60-sec duct & airflow quiz: trigger FIRST, before the maintenance-quiz
      trigger (and therefore before replacement, energy, winter, prep and
@@ -1227,7 +1328,7 @@ function greet(){
     "Hi there! ❄️ I'm <b>"+esc(HOST)+"</b>, the comfort coordinator at <b>"+esc(BIZ)+"</b>.",
     "I can book a tech visit, answer pricing questions, run a free quote estimate — and if your AC dies at midnight, I'm still here. 🚨<br><br>How can I help?"
   ], function(){
-    setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"AC repair pricing",value:"repair pricing"},{label:"🚨 Emergency",value:"emergency"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"}]);
+    setChips([{label:"Book service",value:"book"},{label:"Free quote estimate",value:"quote"},{label:"AC repair pricing",value:"repair pricing"},{label:"🚨 Emergency",value:"emergency"},{label:"🧲 60-sec comfort quiz",value:"quiz"},{label:"📋 60-sec consult-prep quiz",value:"prep quiz"},{label:"🔥 60-sec winter-ready quiz",value:"winter quiz"},{label:"⚡ 60-sec energy-savings quiz",value:"energy quiz"},{label:"🏠 60-sec replacement quiz",value:"replacement quiz"},{label:"🔧 60-sec maintenance quiz",value:"maintenance quiz"},{label:"🌬️ 60-sec duct & airflow quiz",value:"duct quiz"},{label:"🌡️ 60-sec thermostat quiz",value:"thermostat quiz"},{label:"🌀 60-sec mini-split quiz",value:"mini-split quiz"}]);
   });
   setTimeout(function(){ markUnread(); }, FAST ? 100 : 2500);
 }
